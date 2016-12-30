@@ -1,6 +1,33 @@
-## Upute za instalaciju
+## Upute za instalaciju (Linux)
 
 #### IntelliJ IDEA
-#### RubyMine
+* Preuzeti IDEA ultimate ili community paket s web mjesta: https://www.jetbrains.com/idea/download/
+* Raspakirati ga i premjestiti u `/opt` direktorij
+* Pokrenuti `bin/idea.sh`
+
 #### PostgreSQL
+Preuzeti iz repozitorija (Ubuntu):
+
+    sudo apt update
+    sudo apt upgrade
+    sudo apt install postgresql-9.4
+
+Alternativa je pokretanje iz Docker kontejnera, ali za to prvo treba instalirati docker sa `sudo apt install docker`:
+Nakon toga pokrenuti ovu naredbu:
+
+    docker run --name postgres955 -p 5432:5432 -e POSTGRES_PASSWORD=postgres -d postgres:9.5.5
+
+Time se kreira Docker kontejner imena postgres955 izložen na portu 5432 i svaki put kad ga se želi pokrenuti ili zaustaviti obave se naredbe:
+
+    sudo docker start postgres955
+    sudo docker stop postgres955
+
+Ako želite koristiti docker bez `sudo`, to se može napraviti naredbom: `sudo chmod -a -G docker <vaš_username>`. Nakon prvog idućeg logina u sustav vidjet ćete promjene.
+
+
 #### pgAdmin
+Grafički klijent za manipuliranje PostgreSQL bazama podataka. Preuzeti iz repozitorija naredbom:
+
+    sudo apt install pgadmin3
+
+Postoji i verzija 4, ima web i desktop sučelje, ali jako je nestabilna - na svaki složeniji upit zna uzeti i do 2 GB RAM-a.
