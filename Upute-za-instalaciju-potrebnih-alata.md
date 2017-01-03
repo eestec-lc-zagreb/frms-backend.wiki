@@ -5,14 +5,16 @@
 * Raspakirati ga i premjestiti u `/opt` direktorij
 * Pokrenuti `bin/idea.sh`
 
-#### PostgreSQL
+#### PostgreSQL (Klasična instalacija i instalacija u Dockeru)
+##### Klasična instalacija (ne preporučam, ali nije problem, ako se netko ne želi zezati s Dockerom)
 Preuzeti iz repozitorija (Ubuntu):
 
     sudo apt update
     sudo apt upgrade
     sudo apt install postgresql-9.4
 
-Alternativa je pokretanje iz Docker kontejnera, ali za to prvo treba instalirati docker sa `sudo apt install docker`:
+##### Instalacija u Dockeru
+(Preporučena) Alternativa je pokretanje iz Docker kontejnera, ali za to prvo treba instalirati docker sa `sudo apt install docker`:
 Nakon toga pokrenuti ovu naredbu:
 
     docker run --name postgres955 -p 5432:5432 -e POSTGRES_PASSWORD=postgres -d postgres:9.5.5
