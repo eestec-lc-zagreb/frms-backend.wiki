@@ -5,6 +5,16 @@
 * Raspakirati ga i premjestiti u `/opt` direktorij
 * Pokrenuti `bin/idea.sh`
 
+##### Dodatne konfiguracije IntelliJ IDEA alata
+###### Brisanje *Created by* dijela pri kreiranju novog razreda, sučelja, enumeracije...
+* Otići na: `File -> Settings -> Editor -> File and code templates -> Class/Interface/Enum`
+* Umjesto #parse("File Header.java") ostaviti prazan redak
+
+###### Postaviti *wildcard* `*` za importe i statičke importe na 999
+* Otići na: `File -> Settings -> Editor -> Code style -> Java -> Imports (tab)`
+* Postaviti `Class count to use import with *` na 999
+* Postaviti `Names count to use static import with *` na 999
+
 #### PostgreSQL (Klasična instalacija i instalacija u Dockeru)
 ##### Klasična instalacija (ne preporučam, ali nije problem, ako se netko ne želi zezati s Dockerom)
 Preuzeti iz repozitorija (Ubuntu):
