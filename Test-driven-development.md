@@ -41,8 +41,8 @@ Npr. ako imamo:
 
 To je bolje napisati u dva retka:
 
-        assertEquals(1, companies.size());
-        assertTrue("There is no company with name " + someCompany.getName() + " stored", companies.contains(someCompany));
+    assertEquals(1, companies.size());
+    assertTrue("There is no company with name " + someCompany.getName() + " stored", companies.contains(someCompany));
 
 #### Testirati Exceptione
 Dodati iznad testa: `@Test(expected = SomeKindOfException.class)`
