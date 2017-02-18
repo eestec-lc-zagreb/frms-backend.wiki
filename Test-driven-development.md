@@ -46,3 +46,8 @@ To je bolje napisati u dva retka:
 
 #### Testirati Exceptione
 Dodati iznad testa: `@Test(expected = SomeKindOfException.class)`
+
+### Testiranje kontrolera
+Razred: `MockMvc`
+
+Primjer: http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/test/web/servlet/MockMvc.html
