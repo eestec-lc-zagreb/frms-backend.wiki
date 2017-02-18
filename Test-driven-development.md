@@ -48,6 +48,7 @@ To je bolje napisati u dva retka:
 Dodati iznad testa: `@Test(expected = SomeKindOfException.class)`
 
 ### Testiranje kontrolera
+Dovoljno je testirati odgovor kontrolera na određeni zahtjev. Npr. Napraviti poziv prema kontroleru, provjeriti je li status kod odgovarajući, te provjeriti podatke koje je kontroler vratio u JSON obliku.
 Razred: `MockMvc`
 
 Primjer: http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/test/web/servlet/MockMvc.html
