@@ -33,3 +33,22 @@ Poziv: `GET /users/3`
 Odgovor: `{"id": 3, "firstName": "Pero", "lastName": "Perić"}`
 
 Primjetite da se objekt razreda `User` automatski pretvara u JSON. To Spring radi automatski jer smo koristili `@RestController` anotaciju.
+
+### Primjer testa za kontroler
+
+    @Test
+    public void testGetSingleUser() throws Exception {
+        final String url = "/users/3";
+        logger.debug("Sending request on {}", url);
+
+        MockHttpServletResponse response = get(url);
+
+        logger.debug("Response: {}", response.getContentAsString());
+
+        assertEquals(200, response.getStatus());
+        User u = jacksonService.readJson(response.getContentAsString(), User.class);
+
+        assertEquals(3, u.getType());
+        assertEquals("Pero", u.getFirstName());
+        assertEquals("Perić", u.getLastName());
+    }
