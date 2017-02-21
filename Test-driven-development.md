@@ -52,3 +52,11 @@ Dovoljno je testirati odgovor kontrolera na određeni zahtjev. Npr. Napraviti po
 Razred: `MockMvc`
 
 Primjer: http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/test/web/servlet/MockMvc.html
+
+Npr. POST /users
+
+    mvc.perform(MockMvcRequestBuilders
+                .post("/users")
+                .content(content)
+                .contentType(MediaType.APPLICATION_JSON))
+                .andReturn().getResponse();
