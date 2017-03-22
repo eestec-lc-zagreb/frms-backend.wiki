@@ -16,15 +16,9 @@
 * Postaviti `Names count to use static import with *` na 999
 
 #### PostgreSQL (Klasična instalacija i instalacija u Dockeru)
-##### Klasična instalacija (ne preporučam, ali nije problem, ako se netko ne želi zezati s Dockerom)
-Preuzeti iz repozitorija (Ubuntu):
-
-    sudo apt update
-    sudo apt upgrade
-    sudo apt install postgresql-9.4
 
 ##### Instalacija u Dockeru
-(Preporučena) Alternativa je pokretanje iz Docker kontejnera, ali za to prvo treba instalirati docker sa `sudo apt install docker`:
+(Preporučena) instalacija je pokretanje iz Docker kontejnera, ali za to prvo treba instalirati docker sa `sudo apt install docker`:
 Nakon toga pokrenuti ovu naredbu:
 
     docker run --name postgres955 -p 5432:5432 -e POSTGRES_PASSWORD=postgres -d postgres:9.5.5
@@ -35,6 +29,14 @@ Time se kreira Docker kontejner imena postgres955 izložen na portu 5432 i svaki
     sudo docker stop postgres955
 
 Ako želite koristiti docker bez `sudo`, to se može napraviti naredbom: `sudo chmod -a -G docker <vaš_username>`. Nakon prvog idućeg logina u sustav vidjet ćete promjene.
+
+##### Klasična instalacija (ne preporučam, ali nije problem, ako se netko ne želi zezati s Dockerom)
+
+Preuzeti iz repozitorija (Ubuntu):
+
+    sudo apt update
+    sudo apt upgrade
+    sudo apt install postgresql-9.4
 
 
 #### pgAdmin
