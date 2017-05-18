@@ -45,9 +45,3 @@ Grafički klijent za manipuliranje PostgreSQL bazama podataka. Preuzeti iz repoz
     sudo apt install pgadmin3
 
 Postoji i verzija 4, ima web i desktop sučelje, ali jako je nestabilna - na svaki složeniji upit zna uzeti i do 2 GB RAM-a.
-
-#### Flyway
-Alat za terminal za obavljanje migracija baze podataka.
-Može se preuzeti s poveznice: https://flywaydb.org/getstarted/download
-
-Nakon preuzimanja raspakirati sadržaj arhive te ga kopirati u **dva** direktorija pod nazivima: **frmsbackend** i **frmsbackendutest**
