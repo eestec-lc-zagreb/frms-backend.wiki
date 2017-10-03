@@ -18,7 +18,7 @@
 #### PostgreSQL (Klasična instalacija i instalacija u Dockeru)
 
 ##### Instalacija u Dockeru
-(Preporučena) instalacija je pokretanje iz Docker kontejnera, ali za to prvo treba instalirati docker sa `sudo apt install docker`:
+(Preporučena) instalacija je pokretanje iz Docker kontejnera, ali za to prvo treba instalirati [Docker](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/):
 Nakon toga pokrenuti ovu naredbu:
 
     docker run --name postgres955 -p 5432:5432 -e POSTGRES_PASSWORD=postgres -d postgres:9.5.5
